@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "MgGL1fTYE2k=",
+  "success": true,
+  "projectFilePath": "D:\\API Project\\API\\API\\API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
